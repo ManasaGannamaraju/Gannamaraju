@@ -1,0 +1,17 @@
+# --- Site settings: edit these to customize ---
+title: "Your Site Title"
+description: "Articles on Telangana history, culture, and poetry."
+url: ""          # e.g. "https://yourusername.github.io" (leave blank until you deploy)
+baseurl: ""      # e.g. "/article-site" if deployed as a GitHub project page; leave "" for a custom domain or user/org page
+
+# --- Build settings: no need to change these ---
+markdown: kramdown
+permalink: /:title/
+plugins:
+  - jekyll-feed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - netlify.toml

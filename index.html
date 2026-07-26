@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<ul class="article-list">
+  {% for post in site.posts %}
+  <li class="article-item">
+    <a class="article-item-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <p class="article-item-date">{{ post.date | date: "%B %-d, %Y" }}</p>
+    {% if post.excerpt %}
+    <p class="article-item-excerpt">{{ post.excerpt | strip_html | truncate: 200 }}</p>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>

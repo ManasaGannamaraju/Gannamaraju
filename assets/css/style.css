@@ -1,0 +1,137 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fdfcfa;
+  --fg: #222;
+  --muted: #6b6b6b;
+  --accent: #8a3324;
+  --border: #e4e0d8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17181a;
+    --fg: #e8e6e3;
+    --muted: #a0a0a0;
+    --accent: #e0a08c;
+    --border: #333;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+}
+
+.site-header {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: var(--fg);
+  text-decoration: none;
+  font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+}
+
+.site-tagline {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+}
+
+.site-main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.site-footer {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+}
+
+/* Article list (homepage) */
+.article-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.article-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.article-item:first-child {
+  padding-top: 0;
+}
+
+.article-item-title {
+  font-size: 1.3rem;
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.article-item-title:hover {
+  color: var(--accent);
+}
+
+.article-item-date {
+  margin: 0.3rem 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+}
+
+.article-item-excerpt {
+  margin: 0;
+  color: var(--fg);
+}
+
+/* Single article page */
+.article-title {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.article-date {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+  margin-top: 0;
+}
+
+.article-body p {
+  margin: 1.1em 0;
+}
+
+.back-link {
+  font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+  font-size: 0.9rem;
+}
+
+.back-link a, a {
+  color: var(--accent);
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
