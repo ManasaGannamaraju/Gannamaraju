@@ -1,0 +1,153 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fdfcfa;
+  --fg: #222;
+  --muted: #6b6b6b;
+  --accent: #8a3324;
+  --accent-fg: #fff;
+  --border: #e4e0d8;
+  --row-alt: #f6f4f0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17181a;
+    --fg: #e8e6e3;
+    --muted: #a0a0a0;
+    --accent: #e0a08c;
+    --accent-fg: #17181a;
+    --border: #333;
+    --row-alt: #1f2022;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.header, .main, .footer {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.header {
+  padding-top: 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.9rem;
+}
+
+.tagline {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+}
+
+.main {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.join-panel {
+  text-align: center;
+  padding: 1.5rem 0 2rem;
+}
+
+.join-btn {
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  cursor: pointer;
+}
+
+.join-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.join-btn:not(:disabled):hover {
+  opacity: 0.9;
+}
+
+.status-msg {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  min-height: 1.2em;
+}
+
+.status-msg.error {
+  color: var(--accent);
+}
+
+.list-panel h2 {
+  font-size: 1.1rem;
+  margin: 0 0 0.75rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.65rem 0.8rem;
+  white-space: nowrap;
+}
+
+thead th {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid var(--border);
+}
+
+tbody tr:nth-child(even) {
+  background: var(--row-alt);
+}
+
+.empty-row td {
+  color: var(--muted);
+  white-space: normal;
+}
+
+.reset-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+}
+
+.reset-link a {
+  color: var(--muted);
+  text-decoration: underline;
+}
+
+.footer {
+  padding-bottom: 2.5rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: center;
+}

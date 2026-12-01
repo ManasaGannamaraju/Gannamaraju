@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wait Times — Check In</title>
+  <meta name="description" content="Grab a token and see your spot in line.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Wait Times</h1>
+    <p class="tagline">Grab a token and see your spot in line.</p>
+  </header>
+
+  <main class="main">
+    <section class="join-panel">
+      <button id="join-btn" class="join-btn">Join Queue</button>
+      <p id="status-msg" class="status-msg"></p>
+    </section>
+
+    <section class="list-panel">
+      <h2>Current Queue</h2>
+      <div class="table-wrap">
+        <table id="queue-table">
+          <thead>
+            <tr>
+              <th>Token</th>
+              <th>Name</th>
+              <th>Joined</th>
+              <th>Appointment</th>
+            </tr>
+          </thead>
+          <tbody id="queue-body">
+            <tr class="empty-row"><td colspan="4">No one in line yet — be the first!</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <p class="reset-link"><a href="#" id="reset-link">Reset demo data</a></p>
+  </main>
+
+  <footer class="footer">
+    <p>Demo app — not for real-world appointment booking.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Demo app, no login — anyone can append a token or read/reset the list.
+    // Do not store anything sensitive in this project.
+    match /wait_times_tokens/{tokenId} {
+      allow read, write: if true;
+    }
+    match /wait_times_meta/{docId} {
+      allow read, write: if true;
+    }
+  }
+}
