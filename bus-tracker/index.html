@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bus Tracker — Demo</title>
+  <meta name="description" content="Search bus routes and watch a live demo of bus tracking.">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Bus Tracker</h1>
+    <p class="tagline">Search a route, pick a bus, watch it move.</p>
+  </header>
+
+  <main class="main">
+    <!-- Search view -->
+    <section id="search-view" class="panel">
+      <form id="search-form" class="search-form">
+        <label>
+          From
+          <select id="from-select"></select>
+        </label>
+        <label>
+          To
+          <select id="to-select"></select>
+        </label>
+        <button type="submit" class="primary-btn">Search Buses</button>
+      </form>
+      <p id="search-error" class="error-msg"></p>
+
+      <div id="results" class="results"></div>
+    </section>
+
+    <!-- Bus detail view -->
+    <section id="detail-view" class="panel" hidden>
+      <p class="back-link"><a href="#" id="back-link">&larr; New search</a></p>
+      <div id="detail-header"></div>
+
+      <div id="map" class="map"></div>
+
+      <div class="share-row">
+        <input id="share-url" class="share-input" type="text" readonly>
+        <button id="copy-btn" class="secondary-btn" type="button">Copy link</button>
+      </div>
+      <p class="hint">Share this link — anyone who opens it sees the same live position.</p>
+
+      <h2>Past 7 Days — Reliability</h2>
+      <div id="reliability"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Demo app — routes, schedules, and reliability history are sample data, not real bus operations.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
