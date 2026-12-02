@@ -1,5 +1,7 @@
 # Wait Times (demo)
 
+**Live demo:** https://manasagannamaraju.github.io/Gannamaraju/wait-times/
+
 A tiny queueing demo: click **Join Queue** to get a token. You're given a random
 anonymous name, a joined-at timestamp, and the next available appointment slot
 (5 slots, 20 minutes apart, 9:00–10:20 AM). The list is live and shared — anyone

@@ -29,3 +29,8 @@ Also picked up some Git fundamentals while resolving an "unrelated histories" co
 ## Live site
 
 https://manasagannamaraju.github.io/Gannamaraju/
+
+## Other demos in this repo
+
+- [Wait Times](./wait-times/README.md) — live: https://manasagannamaraju.github.io/Gannamaraju/wait-times/
+- [Bus Tracker](./bus-tracker/README.md) — live: https://manasagannamaraju.github.io/Gannamaraju/bus-tracker/
